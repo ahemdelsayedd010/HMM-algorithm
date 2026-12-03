@@ -80,18 +80,6 @@ Install the dependencies:
 pip install numpy pandas
 ```
 
-## How to Run
-
-Open a terminal in the project directory and run:
-
-```powershell
-cd "C:\Users\xafro\OneDrive - Alexandria University\Stochastic\HMM-algorithm"
-python project.py
-```
-
-In VS Code, open `project.py` and click **Run Python File** or press
-**Ctrl+F5**. The console output appears in the VS Code Terminal panel.
-
 ## Observed Output
 
 The training data contains:
